@@ -2,7 +2,7 @@
    Navigation network-first hai taaki naya version turant mile,
    hashed assets cache-first hain taaki app offline bhi khule.
    User data yahan nahi rehta, wo browser local storage me hai. */
-const CACHE = 'pawrecord-web-v0.1.3-2';
+const CACHE = 'pawrecord-web-v0.1.3-3';
 const CORE = [
   './',
   './index.html',

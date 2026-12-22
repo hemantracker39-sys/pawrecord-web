@@ -21,24 +21,8 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-DDbRv-sr.js"></script>
+    <script type="module" crossorigin src="./assets/index-ojeHlH3L.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-yqTjDY6P.css">
-    <script>
-      document.addEventListener('error', function (e) {
-        var img = e.target;
-        if (!img || img.tagName !== 'IMG' || img.dataset.b64retry) return;
-        var src = img.getAttribute('src') || '';
-        if (!/\.(jpg|jpeg|png)(\?.*)?$/i.test(src)) return;
-        img.dataset.b64retry = '1';
-        fetch(src + '.b64').then(function (r) { return r.text(); }).then(function (b64) {
-          var bin = atob(b64.trim());
-          var bytes = new Uint8Array(bin.length);
-          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-          var type = /\.png/i.test(src) ? 'image/png' : 'image/jpeg';
-          img.src = URL.createObjectURL(new Blob([bytes], { type: type }));
-        }).catch(function () {});
-      }, true);
-    </script>
   </head>
   <body>
     <div id="root"></div>
